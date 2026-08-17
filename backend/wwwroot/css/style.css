@@ -1,0 +1,199 @@
+/* ====================================================================
+   TaxEase — GST Invoice & Business Management System
+   Custom Professional Stylesheet (Bootstrap 5 Extension)
+   ==================================================================== */
+
+:root {
+    --primary-color: #0F4C81;
+    --primary-hover: #0B3A64;
+    --secondary-color: #4A5568;
+    --accent-color: #2B6CB0;
+    --success-color: #2F855A;
+    --warning-color: #D69E2E;
+    --danger-color: #C53030;
+    --light-bg: #F7FAFC;
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --border-color: #E2E8F0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--light-bg);
+    color: #2D3748;
+}
+
+/* Sidebar & Navigation */
+.sidebar {
+    width: 250px;
+    background: #1A202C;
+    min-height: 100vh;
+    color: #EDF2F7;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.sidebar-brand {
+    padding: 1.5rem 1.25rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    border-bottom: 1px solid #2D3748;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 1rem 0;
+    margin: 0;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.85rem 1.5rem;
+    color: #A0AEC0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li a.active {
+    color: #FFFFFF;
+    background: var(--primary-color);
+    border-left: 4px solid #63B3ED;
+}
+
+/* Main Content Area */
+.main-content {
+    margin-left: 250px;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+/* Header Navbar */
+.top-header {
+    background: #FFFFFF;
+    padding: 1rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* Metric Cards */
+.stat-card {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.stat-icon.primary { background: #EBF8FF; color: #2B6CB0; }
+.stat-icon.success { background: #F0FFF4; color: #2F855A; }
+.stat-icon.warning { background: #FEFCBF; color: #B7791F; }
+.stat-icon.info { background: #E6FFFA; color: #234E52; }
+
+/* Custom Tables */
+.table-card {
+    background: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+}
+
+.table-card .card-header {
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.table custom-table {
+    margin-bottom: 0;
+}
+
+.table th {
+    background: #EDF2F7;
+    color: #4A5568;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Status Badges */
+.badge-paid { background: #C6F6D5; color: #22543D; font-weight: 600; }
+.badge-unpaid { background: #FED7D7; color: #742A2A; font-weight: 600; }
+.badge-pending { background: #FEFCBF; color: #744210; font-weight: 600; }
+
+/* GST Live Summary Box in Invoice Creation */
+.gst-summary-box {
+    background: #F7FAFC;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--border-color);
+}
+
+.summary-line.grand-total {
+    border-bottom: none;
+    border-top: 2px solid #2D3748;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    padding-top: 0.75rem;
+}
+
+/* Printable Invoice Modal Format */
+.invoice-print-area {
+    background: #FFFFFF;
+    padding: 2.5rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.invoice-header-title {
+    color: var(--primary-color);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}

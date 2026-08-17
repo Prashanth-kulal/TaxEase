@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales & GST Reports — TaxEase</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sidebar Navigation -->
+    <div class="sidebar">
+        <div class="sidebar-brand">
+            <i class="fa-solid fa-file-invoice-dollar text-primary"></i>
+            <span>TaxEase</span>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="index.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+            <li><a href="customers.html"><i class="fa-solid fa-users"></i> Customers</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-box-open"></i> Products</a></li>
+            <li><a href="create-invoice.html"><i class="fa-solid fa-plus-circle"></i> Create Invoice</a></li>
+            <li><a href="invoices.html"><i class="fa-solid fa-receipt"></i> Invoice History</a></li>
+            <li><a href="reports.html" class="active"><i class="fa-solid fa-chart-pie"></i> Sales Reports</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="top-header">
+            <div>
+                <h4 class="mb-0 font-weight-bold">Sales & GST Reports</h4>
+                <small class="text-muted">Business revenue analytics, tax collections, and top product performance</small>
+            </div>
+        </div>
+
+        <!-- Date Range Filter Card -->
+        <div class="card mb-4 border-0 shadow-sm">
+            <div class="card-body p-3">
+                <form id="reportFilterForm" class="row g-2 align-items-center">
+                    <div class="col-md-4">
+                        <label for="fromDate" class="form-label small text-muted mb-1">From Date</label>
+                        <input type="date" id="fromDate" class="form-control">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="toDate" class="form-label small text-muted mb-1">To Date</label>
+                        <input type="date" id="toDate" class="form-control">
+                    </div>
+                    <div class="col-md-4 mt-4">
+                        <button type="submit" class="btn btn-primary me-2"><i class="fa-solid fa-filter me-1"></i> Generate Report</button>
+                        <button type="button" class="btn btn-outline-secondary" id="resetReportBtn"><i class="fa-solid fa-rotate-left me-1"></i> Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div id="alertContainer"></div>
+
+        <!-- Metric Summary Cards -->
+        <div class="row g-3 mb-4">
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <small class="text-muted text-uppercase fw-semibold">Total Revenue</small>
+                    <h3 class="mb-0 mt-2 font-weight-bold text-primary" id="reportRevenue">₹0.00</h3>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <small class="text-muted text-uppercase fw-semibold">Total GST Collected</small>
+                    <h3 class="mb-0 mt-2 font-weight-bold text-info" id="reportGST">₹0.00</h3>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <small class="text-muted text-uppercase fw-semibold">Invoices Count</small>
+                    <h3 class="mb-0 mt-2 font-weight-bold text-dark" id="reportCount">0</h3>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-card">
+                    <small class="text-muted text-uppercase fw-semibold">Total Discounts</small>
+                    <h3 class="mb-0 mt-2 font-weight-bold text-danger" id="reportDiscount">₹0.00</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Selling Products Table -->
+        <div class="table-card">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="fa-solid fa-trophy text-warning me-2"></i> Top 5 Selling Products</h5>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Product Name</th>
+                            <th>HSN Code</th>
+                            <th>Quantity Sold</th>
+                            <th>Total Revenue Generated</th>
+                        </tr>
+                    </thead>
+                    <tbody id="topProductsTableBody">
+                        <tr><td colspan="5" class="text-center py-4 text-muted">Loading top products report...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/reports.js"></script>
+</body>
+</html>

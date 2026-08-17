@@ -1,0 +1,258 @@
+[4F2C:5AFC][2026-08-15T12:07:39]i001: Burn v3.14.1.9323, Windows v10.0 (Build 22631: Service Pack 0), path: C:\Users\PRASHA~1\AppData\Local\Temp\{7AEE8D3B-DE9E-47DF-BD75-DFDF0577B6F3}\.cr\dotnet-sdk.exe
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'DOTNETHOME' to value '[DOTNETHOME_X64]'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'BUNDLEMONIKER' to value 'Microsoft .NET SDK 8.0.406'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'DOTNETSDKVERSION' to value '8.0.406'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'DOTNETRUNTIMEVERSION' to value '8.0.13'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'ASPNETCOREVERSION' to value '8.0.13'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'WINFORMSANDWPFVERSION' to value '8.0.13'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'DOTNETHOMESIMILARITYCHECKOVERRIDE' to value ''
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'VERSIONMAJOR' to value '8'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'VERSIONMINOR' to value '0'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Initializing string variable 'MINIMUMVSVERSION' to value '17.8.3'
+[4F2C:5AFC][2026-08-15T12:07:39]i009: Command Line: '-burn.clean.room=C:\Users\PRASHA~1\AppData\Local\Temp\dotnet-sdk.exe -burn.filehandle.attached=632 -burn.filehandle.self=728 /install /quiet /norestart /log C:\winman\dotnet_install.log'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Setting string variable 'WixBundleOriginalSource' to value 'C:\Users\PRASHA~1\AppData\Local\Temp\dotnet-sdk.exe'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Setting string variable 'WixBundleOriginalSourceFolder' to value 'C:\Users\PRASHA~1\AppData\Local\Temp\'
+[4F2C:5AFC][2026-08-15T12:07:39]i000: Setting string variable 'WixBundleLog' to value 'C:\winman\dotnet_install.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleName' to value 'Microsoft .NET SDK 8.0.406 (x64)'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleManufacturer' to value 'Microsoft Corporation'
+[4F2C:6A08][2026-08-15T12:07:40]i000: Setting numeric variable 'WixStdBALanguageId' to value 1033
+[4F2C:6A08][2026-08-15T12:07:40]i000: Setting version variable 'WixBundleFileVersion' to value '8.4.625.7209'
+[4F2C:5AFC][2026-08-15T12:07:40]i100: Detect begin, 28 packages
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting numeric variable 'DotnetInstallLocationExists_x64' to value 1
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Registry key not found. Key = 'SOFTWARE\dotnet\Setup\InstalledVersions\x86'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting numeric variable 'DotnetInstallLocationExists_x86' to value 0
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'DotnetInstallLocationExists_x64' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'DOTNETHOME_X64' to value 'C:\Program Files\dotnet\'
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'NOT DotnetInstallLocationExists_x64 AND NOT NativeMachine="34404"' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'DotnetExeExists_alt_x64' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'NOT DotnetInstallLocationExists_x64 AND (NOT NativeMachine OR NativeMachine="34404")' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'DotnetExeExists_x64' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'DotnetInstallLocationExists_x86' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'NOT DotnetInstallLocationExists_x86' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i000: File search: DotnetExeSearch_x86, did not find path: C:\Program Files (x86)\dotnet\dotnet.exe
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting numeric variable 'DotnetExeExists_x86' to value 0
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'DotnetExeExists_x86' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Registry key not found. Key = 'SOFTWARE\Microsoft\.NET'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Registry key not found. Key = 'SOFTWARE\Microsoft\.NET\8.0'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting numeric variable 'RemoveSpecificPreviousVersionRegistryKeyExists' to value 0
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'RemoveSpecificPreviousVersionRegistryKeyExists=1' evaluates to false.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'WixBundleAction >= 3' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i103: Detected related package: {C4C6E39D-48AE-426C-960C-46ED3447DDEB}, scope: PerMachine, version: 64.48.26165.0, language: 0 operation: MajorUpgrade
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: Finalizer, state: Present, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_runtime_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_hostfxr_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_host_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_targeting_pack_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_apphost_pack_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_apphost_pack_8.0.13_win_x64_x86.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_apphost_pack_8.0.13_win_x64_arm64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: netstandard_targeting_pack_2.1.0_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: windowsdesktop_runtime_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: windowsdesktop_targeting_pack_8.0.13_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: f0a38d69b91da2c9cf4812140d614380_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _28c86dc0e8d71959057ea0317b3698a3_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _4ab27be2a7a2a677d46caf9075f2248d_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _24bb901c0e890ef24f6b95928cd093a1_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: fbafa6938113eb2095e12092037bd5fe_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: d1dc2b2ad7885434dc8159c1f689486d_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: c9420ebb6e2ca1760b925df79b940ec8_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _17ae6abfa8306c710344bae949f73a0b_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _20910e2559566c625c7b67dfcc7b18b2_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: e0089f2e7dc9709b560b8946df9a5c5c_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _7b5860d247aa1e1269a8c7555e55eaee_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: _729ebc3a4ae248c9d9e33c8304329ec3_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: dotnet_sdk_internal_8.0.406_win_x64.msi, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i101: Detected package: AspNetCoreSharedFramework_x64, state: Absent, cached: None
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'RemoveUpgradeRelatedBundle' to value 'always'
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'WixBundleInstalled OR (NOT DOTNETHOME_X64 ~= DOTNETHOME_X86) OR DOTNETHOMESIMILARITYCHECKOVERRIDE' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'WixBundleInstalled OR (NOT DOTNETHOME_ARM64 ~= DOTNETHOME_X86) OR DOTNETHOMESIMILARITYCHECKOVERRIDE' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'WixBundleInstalled OR (NOT DOTNETHOME_ARM64 ~= DOTNETHOME_X64) OR (NOT NativeMachine="43620") OR DOTNETHOMESIMILARITYCHECKOVERRIDE' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i199: Detect complete, result: 0x0
+[4F2C:5AFC][2026-08-15T12:07:40]i200: Plan begin, 28 packages, action: Install
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'WixBundleAction >= 4' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]w321: Skipping dependency registration on package with no dependency providers: Finalizer
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_runtime_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_000_dotnet_runtime_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_runtime_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_000_dotnet_runtime_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_hostfxr_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_001_dotnet_hostfxr_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_hostfxr_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_001_dotnet_hostfxr_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_host_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_002_dotnet_host_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_host_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_002_dotnet_host_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_targeting_pack_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_003_dotnet_targeting_pack_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_targeting_pack_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_003_dotnet_targeting_pack_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_apphost_pack_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_004_dotnet_apphost_pack_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_apphost_pack_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_004_dotnet_apphost_pack_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_apphost_pack_8.0.13_win_x64_x86.msi' to value 'C:\winman\dotnet_install_005_dotnet_apphost_pack_8.0.13_win_x64_x86.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_apphost_pack_8.0.13_win_x64_x86.msi' to value 'C:\winman\dotnet_install_005_dotnet_apphost_pack_8.0.13_win_x64_x86.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi' to value 'C:\winman\dotnet_install_006_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi' to value 'C:\winman\dotnet_install_006_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_netstandard_targeting_pack_2.1.0_win_x64.msi' to value 'C:\winman\dotnet_install_007_netstandard_targeting_pack_2.1.0_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_netstandard_targeting_pack_2.1.0_win_x64.msi' to value 'C:\winman\dotnet_install_007_netstandard_targeting_pack_2.1.0_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_windowsdesktop_runtime_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_008_windowsdesktop_runtime_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_windowsdesktop_runtime_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_008_windowsdesktop_runtime_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_windowsdesktop_targeting_pack_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_009_windowsdesktop_targeting_pack_8.0.13_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_windowsdesktop_targeting_pack_8.0.13_win_x64.msi' to value 'C:\winman\dotnet_install_009_windowsdesktop_targeting_pack_8.0.13_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi' to value 'C:\winman\dotnet_install_010_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi' to value 'C:\winman\dotnet_install_010_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi' to value 'C:\winman\dotnet_install_011_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi' to value 'C:\winman\dotnet_install_011_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_f0a38d69b91da2c9cf4812140d614380_x64.msi' to value 'C:\winman\dotnet_install_012_f0a38d69b91da2c9cf4812140d614380_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_f0a38d69b91da2c9cf4812140d614380_x64.msi' to value 'C:\winman\dotnet_install_012_f0a38d69b91da2c9cf4812140d614380_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi' to value 'C:\winman\dotnet_install_013_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi' to value 'C:\winman\dotnet_install_013_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__28c86dc0e8d71959057ea0317b3698a3_x64.msi' to value 'C:\winman\dotnet_install_014__28c86dc0e8d71959057ea0317b3698a3_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__28c86dc0e8d71959057ea0317b3698a3_x64.msi' to value 'C:\winman\dotnet_install_014__28c86dc0e8d71959057ea0317b3698a3_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__4ab27be2a7a2a677d46caf9075f2248d_x64.msi' to value 'C:\winman\dotnet_install_015__4ab27be2a7a2a677d46caf9075f2248d_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__4ab27be2a7a2a677d46caf9075f2248d_x64.msi' to value 'C:\winman\dotnet_install_015__4ab27be2a7a2a677d46caf9075f2248d_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__24bb901c0e890ef24f6b95928cd093a1_x64.msi' to value 'C:\winman\dotnet_install_016__24bb901c0e890ef24f6b95928cd093a1_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__24bb901c0e890ef24f6b95928cd093a1_x64.msi' to value 'C:\winman\dotnet_install_016__24bb901c0e890ef24f6b95928cd093a1_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_fbafa6938113eb2095e12092037bd5fe_x64.msi' to value 'C:\winman\dotnet_install_017_fbafa6938113eb2095e12092037bd5fe_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_fbafa6938113eb2095e12092037bd5fe_x64.msi' to value 'C:\winman\dotnet_install_017_fbafa6938113eb2095e12092037bd5fe_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_d1dc2b2ad7885434dc8159c1f689486d_x64.msi' to value 'C:\winman\dotnet_install_018_d1dc2b2ad7885434dc8159c1f689486d_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_d1dc2b2ad7885434dc8159c1f689486d_x64.msi' to value 'C:\winman\dotnet_install_018_d1dc2b2ad7885434dc8159c1f689486d_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_c9420ebb6e2ca1760b925df79b940ec8_x64.msi' to value 'C:\winman\dotnet_install_019_c9420ebb6e2ca1760b925df79b940ec8_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_c9420ebb6e2ca1760b925df79b940ec8_x64.msi' to value 'C:\winman\dotnet_install_019_c9420ebb6e2ca1760b925df79b940ec8_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__17ae6abfa8306c710344bae949f73a0b_x64.msi' to value 'C:\winman\dotnet_install_020__17ae6abfa8306c710344bae949f73a0b_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__17ae6abfa8306c710344bae949f73a0b_x64.msi' to value 'C:\winman\dotnet_install_020__17ae6abfa8306c710344bae949f73a0b_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__20910e2559566c625c7b67dfcc7b18b2_x64.msi' to value 'C:\winman\dotnet_install_021__20910e2559566c625c7b67dfcc7b18b2_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__20910e2559566c625c7b67dfcc7b18b2_x64.msi' to value 'C:\winman\dotnet_install_021__20910e2559566c625c7b67dfcc7b18b2_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi' to value 'C:\winman\dotnet_install_022_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi' to value 'C:\winman\dotnet_install_022_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__7b5860d247aa1e1269a8c7555e55eaee_x64.msi' to value 'C:\winman\dotnet_install_023__7b5860d247aa1e1269a8c7555e55eaee_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__7b5860d247aa1e1269a8c7555e55eaee_x64.msi' to value 'C:\winman\dotnet_install_023__7b5860d247aa1e1269a8c7555e55eaee_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi' to value 'C:\winman\dotnet_install_024__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi' to value 'C:\winman\dotnet_install_024__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_dotnet_sdk_internal_8.0.406_win_x64.msi' to value 'C:\winman\dotnet_install_025_dotnet_sdk_internal_8.0.406_win_x64.msi_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_dotnet_sdk_internal_8.0.406_win_x64.msi' to value 'C:\winman\dotnet_install_025_dotnet_sdk_internal_8.0.406_win_x64.msi.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i052: Condition 'VersionNT64 AND (NOT OPT_NO_SHAREDFX OR OPT_NO_SHAREDFX="0")' evaluates to true.
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleRollbackLog_AspNetCoreSharedFramework_x64' to value 'C:\winman\dotnet_install_026_AspNetCoreSharedFramework_x64_rollback.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i000: Setting string variable 'WixBundleLog_AspNetCoreSharedFramework_x64' to value 'C:\winman\dotnet_install_026_AspNetCoreSharedFramework_x64.log'
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: Finalizer, state: Present, default requested: Present, ba requested: Present, execute: None, rollback: None, cache: Yes, uncache: No, dependency: None
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_runtime_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_hostfxr_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_host_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_targeting_pack_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_apphost_pack_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_apphost_pack_8.0.13_win_x64_x86.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_apphost_pack_8.0.13_win_x64_arm64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: netstandard_targeting_pack_2.1.0_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: windowsdesktop_runtime_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: windowsdesktop_targeting_pack_8.0.13_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: f0a38d69b91da2c9cf4812140d614380_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _28c86dc0e8d71959057ea0317b3698a3_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _4ab27be2a7a2a677d46caf9075f2248d_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _24bb901c0e890ef24f6b95928cd093a1_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: fbafa6938113eb2095e12092037bd5fe_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: d1dc2b2ad7885434dc8159c1f689486d_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: c9420ebb6e2ca1760b925df79b940ec8_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _17ae6abfa8306c710344bae949f73a0b_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _20910e2559566c625c7b67dfcc7b18b2_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: e0089f2e7dc9709b560b8946df9a5c5c_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _7b5860d247aa1e1269a8c7555e55eaee_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: _729ebc3a4ae248c9d9e33c8304329ec3_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: dotnet_sdk_internal_8.0.406_win_x64.msi, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i201: Planned package: AspNetCoreSharedFramework_x64, state: Absent, default requested: Present, ba requested: Present, execute: Install, rollback: Uninstall, cache: Yes, uncache: No, dependency: Register
+[4F2C:5AFC][2026-08-15T12:07:40]i299: Plan complete, result: 0x0
+[4F2C:5AFC][2026-08-15T12:07:40]i300: Apply begin
+[4F2C:5AFC][2026-08-15T12:07:40]i010: Launching elevated engine process.
+[4F2C:5AFC][2026-08-15T12:07:40]e000: Error 0x80070032: Failed to launch elevated child process: C:\Users\PRASHA~1\AppData\Local\Temp\{AA32FC98-68D6-4E5B-9A4E-0D7A087CA69F}\.be\dotnet-sdk-8.0.406-win-x64.exe
+[4F2C:5AFC][2026-08-15T12:07:40]e000: Error 0x80070032: Failed to elevate.
+[4F2C:5AFC][2026-08-15T12:07:40]e000: Error 0x80070032: Failed to actually elevate.
+[4F2C:5AFC][2026-08-15T12:07:40]e000: Error 0x80070032: Failed to elevate.
+[4F2C:5AFC][2026-08-15T12:07:40]i399: Apply complete, result: 0x80070032, restart: None, ba requested restart:  No
+[4F2C:5AFC][2026-08-15T12:07:40]i500: Shutting down, exit code: 0x32
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: ASPNETCOREVERSION = 8.0.13
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: BUNDLEMONIKER = Microsoft .NET SDK 8.0.406
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DotnetExeExists_x86 = 0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DOTNETHOME = C:\Program Files\dotnet\
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DOTNETHOME_X64 = C:\Program Files\dotnet\
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DOTNETHOMESIMILARITYCHECKOVERRIDE = 
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DotnetInstallLocationExists_x64 = 1
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DotnetInstallLocationExists_x86 = 0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DOTNETRUNTIMEVERSION = 8.0.13
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: DOTNETSDKVERSION = 8.0.406
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: MINIMUMVSVERSION = 17.8.3
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: NativeMachine = 34404
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: ProgramFilesFolder = C:\Program Files (x86)\
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: RemoveSpecificPreviousVersionRegistryKeyExists = 0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: RemoveUpgradeRelatedBundle = always
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: VERSIONMAJOR = 8
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: VERSIONMINOR = 0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: VersionNT64 = 10.0.0.0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WINFORMSANDWPFVERSION = 8.0.13
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleAction = 5
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleElevated = 0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleFileVersion = 8.4.625.7209
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleInstalled = 0
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog = C:\winman\dotnet_install.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__17ae6abfa8306c710344bae949f73a0b_x64.msi = C:\winman\dotnet_install_020__17ae6abfa8306c710344bae949f73a0b_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__20910e2559566c625c7b67dfcc7b18b2_x64.msi = C:\winman\dotnet_install_021__20910e2559566c625c7b67dfcc7b18b2_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__24bb901c0e890ef24f6b95928cd093a1_x64.msi = C:\winman\dotnet_install_016__24bb901c0e890ef24f6b95928cd093a1_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__28c86dc0e8d71959057ea0317b3698a3_x64.msi = C:\winman\dotnet_install_014__28c86dc0e8d71959057ea0317b3698a3_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__4ab27be2a7a2a677d46caf9075f2248d_x64.msi = C:\winman\dotnet_install_015__4ab27be2a7a2a677d46caf9075f2248d_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi = C:\winman\dotnet_install_024__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog__7b5860d247aa1e1269a8c7555e55eaee_x64.msi = C:\winman\dotnet_install_023__7b5860d247aa1e1269a8c7555e55eaee_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi = C:\winman\dotnet_install_010_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_AspNetCoreSharedFramework_x64 = C:\winman\dotnet_install_026_AspNetCoreSharedFramework_x64.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_c9420ebb6e2ca1760b925df79b940ec8_x64.msi = C:\winman\dotnet_install_019_c9420ebb6e2ca1760b925df79b940ec8_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_d1dc2b2ad7885434dc8159c1f689486d_x64.msi = C:\winman\dotnet_install_018_d1dc2b2ad7885434dc8159c1f689486d_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi = C:\winman\dotnet_install_011_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_apphost_pack_8.0.13_win_x64.msi = C:\winman\dotnet_install_004_dotnet_apphost_pack_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi = C:\winman\dotnet_install_006_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_apphost_pack_8.0.13_win_x64_x86.msi = C:\winman\dotnet_install_005_dotnet_apphost_pack_8.0.13_win_x64_x86.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_host_8.0.13_win_x64.msi = C:\winman\dotnet_install_002_dotnet_host_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_hostfxr_8.0.13_win_x64.msi = C:\winman\dotnet_install_001_dotnet_hostfxr_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_runtime_8.0.13_win_x64.msi = C:\winman\dotnet_install_000_dotnet_runtime_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_sdk_internal_8.0.406_win_x64.msi = C:\winman\dotnet_install_025_dotnet_sdk_internal_8.0.406_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_dotnet_targeting_pack_8.0.13_win_x64.msi = C:\winman\dotnet_install_003_dotnet_targeting_pack_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi = C:\winman\dotnet_install_022_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi = C:\winman\dotnet_install_013_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_f0a38d69b91da2c9cf4812140d614380_x64.msi = C:\winman\dotnet_install_012_f0a38d69b91da2c9cf4812140d614380_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_fbafa6938113eb2095e12092037bd5fe_x64.msi = C:\winman\dotnet_install_017_fbafa6938113eb2095e12092037bd5fe_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_netstandard_targeting_pack_2.1.0_win_x64.msi = C:\winman\dotnet_install_007_netstandard_targeting_pack_2.1.0_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_windowsdesktop_runtime_8.0.13_win_x64.msi = C:\winman\dotnet_install_008_windowsdesktop_runtime_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleLog_windowsdesktop_targeting_pack_8.0.13_win_x64.msi = C:\winman\dotnet_install_009_windowsdesktop_targeting_pack_8.0.13_win_x64.msi.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleManufacturer = Microsoft Corporation
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleName = Microsoft .NET SDK 8.0.406 (x64)
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleOriginalSource = C:\Users\PRASHA~1\AppData\Local\Temp\dotnet-sdk.exe
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleOriginalSourceFolder = C:\Users\PRASHA~1\AppData\Local\Temp\
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleProviderKey = {5bc72c54-2e12-490a-9455-d947e277f14a}
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__17ae6abfa8306c710344bae949f73a0b_x64.msi = C:\winman\dotnet_install_020__17ae6abfa8306c710344bae949f73a0b_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__20910e2559566c625c7b67dfcc7b18b2_x64.msi = C:\winman\dotnet_install_021__20910e2559566c625c7b67dfcc7b18b2_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__24bb901c0e890ef24f6b95928cd093a1_x64.msi = C:\winman\dotnet_install_016__24bb901c0e890ef24f6b95928cd093a1_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__28c86dc0e8d71959057ea0317b3698a3_x64.msi = C:\winman\dotnet_install_014__28c86dc0e8d71959057ea0317b3698a3_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__4ab27be2a7a2a677d46caf9075f2248d_x64.msi = C:\winman\dotnet_install_015__4ab27be2a7a2a677d46caf9075f2248d_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi = C:\winman\dotnet_install_024__729ebc3a4ae248c9d9e33c8304329ec3_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog__7b5860d247aa1e1269a8c7555e55eaee_x64.msi = C:\winman\dotnet_install_023__7b5860d247aa1e1269a8c7555e55eaee_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi = C:\winman\dotnet_install_010_aspnetcore_targeting_pack_8.0.13_servicing.25066.10_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_AspNetCoreSharedFramework_x64 = C:\winman\dotnet_install_026_AspNetCoreSharedFramework_x64_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_c9420ebb6e2ca1760b925df79b940ec8_x64.msi = C:\winman\dotnet_install_019_c9420ebb6e2ca1760b925df79b940ec8_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_d1dc2b2ad7885434dc8159c1f689486d_x64.msi = C:\winman\dotnet_install_018_d1dc2b2ad7885434dc8159c1f689486d_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi = C:\winman\dotnet_install_011_dotnet_80templates_8.0.406_servicing.25072.9_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_apphost_pack_8.0.13_win_x64.msi = C:\winman\dotnet_install_004_dotnet_apphost_pack_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi = C:\winman\dotnet_install_006_dotnet_apphost_pack_8.0.13_win_x64_arm64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_apphost_pack_8.0.13_win_x64_x86.msi = C:\winman\dotnet_install_005_dotnet_apphost_pack_8.0.13_win_x64_x86.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_host_8.0.13_win_x64.msi = C:\winman\dotnet_install_002_dotnet_host_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_hostfxr_8.0.13_win_x64.msi = C:\winman\dotnet_install_001_dotnet_hostfxr_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_runtime_8.0.13_win_x64.msi = C:\winman\dotnet_install_000_dotnet_runtime_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_sdk_internal_8.0.406_win_x64.msi = C:\winman\dotnet_install_025_dotnet_sdk_internal_8.0.406_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_dotnet_targeting_pack_8.0.13_win_x64.msi = C:\winman\dotnet_install_003_dotnet_targeting_pack_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi = C:\winman\dotnet_install_022_e0089f2e7dc9709b560b8946df9a5c5c_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi = C:\winman\dotnet_install_013_ef05a2a0a7cab4628b9a106ebdf303e5_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_f0a38d69b91da2c9cf4812140d614380_x64.msi = C:\winman\dotnet_install_012_f0a38d69b91da2c9cf4812140d614380_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_fbafa6938113eb2095e12092037bd5fe_x64.msi = C:\winman\dotnet_install_017_fbafa6938113eb2095e12092037bd5fe_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_netstandard_targeting_pack_2.1.0_win_x64.msi = C:\winman\dotnet_install_007_netstandard_targeting_pack_2.1.0_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_windowsdesktop_runtime_8.0.13_win_x64.msi = C:\winman\dotnet_install_008_windowsdesktop_runtime_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleRollbackLog_windowsdesktop_targeting_pack_8.0.13_win_x64.msi = C:\winman\dotnet_install_009_windowsdesktop_targeting_pack_8.0.13_win_x64.msi_rollback.log
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleSourceProcessFolder = C:\Users\PRASHA~1\AppData\Local\Temp\
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleSourceProcessPath = C:\Users\PRASHA~1\AppData\Local\Temp\dotnet-sdk.exe
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleTag = 
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleUILevel = 2
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixBundleVersion = 8.4.625.7209
+[4F2C:5AFC][2026-08-15T12:07:40]i410: Variable: WixStdBALanguageId = 1033
+[4F2C:5AFC][2026-08-15T12:07:40]i007: Exit code: 0x32, restarting: No

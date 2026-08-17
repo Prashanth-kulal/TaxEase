@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\create-invoice.html",
+      "PackagePath": "staticwebassets\\create-invoice.html"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\customers.html",
+      "PackagePath": "staticwebassets\\customers.html"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\invoices.html",
+      "PackagePath": "staticwebassets\\invoices.html"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\api.js",
+      "PackagePath": "staticwebassets\\js\\api.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\create-invoice.js",
+      "PackagePath": "staticwebassets\\js\\create-invoice.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\customers.js",
+      "PackagePath": "staticwebassets\\js\\customers.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\dashboard.js",
+      "PackagePath": "staticwebassets\\js\\dashboard.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\invoices.js",
+      "PackagePath": "staticwebassets\\js\\invoices.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\products.js",
+      "PackagePath": "staticwebassets\\js\\products.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\js\\reports.js",
+      "PackagePath": "staticwebassets\\js\\reports.js"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\products.html",
+      "PackagePath": "staticwebassets\\products.html"
+    },
+    {
+      "Id": "C:\\winman\\backend\\wwwroot\\reports.html",
+      "PackagePath": "staticwebassets\\reports.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TaxEase.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TaxEase.props",
+      "PackagePath": "build\\TaxEase.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TaxEase.props",
+      "PackagePath": "buildMultiTargeting\\TaxEase.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TaxEase.props",
+      "PackagePath": "buildTransitive\\TaxEase.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
